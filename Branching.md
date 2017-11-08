@@ -1,10 +1,10 @@
 ### Quick Legend
 <table>
 <th>Instance<th>Branch<th>Description, Instructions, Notes
-<tr><td>Stable<td>`stable`<td>Accepts merges from `master `and `hotfix`
-<tr><td>Working<td>`master`<td>Accepts merges from `feature`, `bug`, and `hotfix`.
-<tr><td>Features/Issues<td>features<td>Always branch off HEAD of `master`
-<tr><td>Bugs<td>bugs<td>Always branch off HEAD of `master`
+<tr><td>Stable<td>stable<td>Accepts merges from master and hotfix
+<tr><td>Working<td>master<td>Accepts merges from feature, bug, and hotfix
+<td><td>Feature<td>feature<td>Always branch off HEAD of master
+<tr><td>Bugs<td>bug-*<td>Always branch off HEAD of master
 <tr><td>Hotfix<td>hotfix-*<td>Always branch off Stable
 </table>
 
