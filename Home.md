@@ -1,4 +1,4 @@
-Welcome to the fact-this-shoot wiki!
+Welcome to the Fact This Shoot wiki!
 
 ### Introduction
 * Installation
