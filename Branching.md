@@ -6,3 +6,6 @@
 <tr><td>Features/Issues<td>topic-*<td>Always branch off HEAD of Working
 <tr><td>Hotfix<td>hotfix-*<td>Always branch off Stable
 </table>
+
+### Workflow Diagram
+![](https://camo.githubusercontent.com/f011896cab0a6e086954a10d3a5132d57ca69468/687474703a2f2f662e636c2e6c792f6974656d732f3369315a336e3154316b3339327231413351306d2f676974666c6f772d6d6f64656c2e3030312e706e67)
